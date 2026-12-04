@@ -29844,10 +29844,50 @@
       "date": "2026-11-25",
       "bigmac_usd": 6.22,
       "bigmac_satoshi": 10303.369632557322
+    },
+    {
+      "date": "2026-11-26",
+      "bigmac_usd": 6.22,
+      "bigmac_satoshi": 10281.127684333016
+    },
+    {
+      "date": "2026-11-27",
+      "bigmac_usd": 6.22,
+      "bigmac_satoshi": 10390.269896448097
+    },
+    {
+      "date": "2026-11-28",
+      "bigmac_usd": 6.22,
+      "bigmac_satoshi": 10484.93675324325
+    },
+    {
+      "date": "2026-11-29",
+      "bigmac_usd": 6.22,
+      "bigmac_satoshi": 10374.637846745583
+    },
+    {
+      "date": "2026-11-30",
+      "bigmac_usd": 6.22,
+      "bigmac_satoshi": 10447.109409116867
+    },
+    {
+      "date": "2026-12-01",
+      "bigmac_usd": 6.22,
+      "bigmac_satoshi": 10429.889178235402
+    },
+    {
+      "date": "2026-12-02",
+      "bigmac_usd": 6.22,
+      "bigmac_satoshi": 10566.406979944211
+    },
+    {
+      "date": "2026-12-03",
+      "bigmac_usd": 6.22,
+      "bigmac_satoshi": 11789.077855297599
     }
   ],
   "max_price": 6.22,
   "max_price_satoshi": 7059999999.999999,
   "smallest_date": "2010-07-17",
-  "biggest_date": "2026-11-25"
+  "biggest_date": "2026-12-03"
 }
