@@ -220,6 +220,21 @@ bash update-and-rebuild.sh --deploy    # update + rebuild + deploy
 Exit codes: `0` clean, `1` an updater failed, `2` a dataset is stale or missing,
 `3` both.
 
+### Daily cron
+
+`script.sh` is the scheduled run: `scripts/update.sh` (one 60s retry, because the
+Central Bank SGS answers a transient 502 now and then), `bun run build` as the
+gate, then commit + push `public/datasets` so the Pages workflow republishes the
+homepage and `/debase`. An updater failure aborts before git, so a bad fetch never
+reaches `main`.
+
+```
+17 6 * * * /Users/afa/Developer/arthur/outros/bitcoin_things_site/new_site_here/script.sh >> /Users/afa/Developer/arthur/outros/bitcoin_things_site/new_site_here/cron-update.log 2>&1
+```
+
+Output lands in `cron-update.log` (gitignored, like every `*.log`). Nothing to
+publish is a clean exit, not an error.
+
 ### What updates what
 
 Every updater is TypeScript and runs under Bun (or `npx tsx` as a fallback). There is
